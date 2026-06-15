@@ -1,0 +1,174 @@
+.couple-name-large {
+  font-size: 4em;
+}
+
+.couple-ampersand {
+  font-size: 3em;
+}
+
+.announcement-text {
+  font-family: "Gugi", cursive;
+  font-size: 1em;
+}
+
+.wedding-date-location {
+  font-family: "Noto Serif KR", serif;
+  font-size: 1em;
+  letter-spacing: -1px;
+}
+
+.wedding-date {
+  font-size: 1.4em;
+}
+
+.serif-heading {
+  font-family: "Noto Serif KR", serif;
+}
+
+.couple-first-name {
+  font-family: "Sunflower", sans-serif;
+  font-size: 1.5em;
+}
+
+#countdown {
+  background:
+    linear-gradient(rgba(255, 250, 248, 0.94), rgba(255, 247, 247, 0.98)),
+    url("../images/gift/gift-background.jpg") center center / cover fixed;
+  padding: 72px 15px;
+}
+
+.countdown-container {
+  position: relative;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 42px 36px 34px;
+  overflow: hidden;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(245, 138, 119, 0.32);
+  border-radius: 8px;
+  box-shadow: 0 22px 55px rgba(95, 31, 45, 0.12);
+}
+
+.countdown-container:before,
+.countdown-container:after {
+  content: "";
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(245, 138, 119, 0.55),
+    transparent
+  );
+}
+
+.countdown-container:before {
+  top: 20px;
+}
+
+.countdown-container:after {
+  bottom: 20px;
+}
+
+.countdown-kicker {
+  margin-bottom: 4px;
+  color: #f26147;
+  font-family: "Noto Serif KR", serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.countdown-container h3 {
+  margin: 0;
+  color: #5f1f2d;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.countdown-item {
+  min-width: 0;
+  padding: 22px 12px 18px;
+  text-align: center;
+  background: #fffaf8;
+  border: 1px solid rgba(245, 138, 119, 0.28);
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(95, 31, 45, 0.08);
+}
+
+.countdown-number {
+  display: block;
+  color: #5f1f2d;
+  font-family: "Noto Serif KR", serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.countdown-label {
+  display: block;
+  margin-top: 10px;
+  color: #85655f;
+  font-family: "Dosis", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.countdown-date {
+  margin-top: 24px;
+  color: #85655f;
+  font-family: "Noto Serif KR", serif;
+  font-size: 1rem;
+}
+
+@media (max-width: 576px) {
+  #countdown {
+    padding: 54px 14px;
+  }
+
+  .countdown-container {
+    padding: 36px 18px 30px;
+  }
+
+  .countdown-container:before,
+  .countdown-container:after {
+    left: 20px;
+    right: 20px;
+  }
+
+  .countdown-container h3 {
+    font-size: 3rem;
+  }
+
+  .countdown {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .countdown-item {
+    padding: 18px 8px 15px;
+  }
+
+  .countdown-number {
+    font-size: 2.35rem;
+  }
+
+  .countdown-label {
+    font-size: 0.7rem;
+  }
+}

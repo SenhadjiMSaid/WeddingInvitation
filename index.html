@@ -1,11 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-US">
   <head>
     <meta charset="UTF-8" />
     <meta content="IE=edge" http-equiv="X-UA-Compatible" />
     <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <title>Sungwook & Unji's Wedding</title>
-    <meta content="Welcome to Sungwook & Unji's Wedding" name="description" />
+    <title>Imad & Iman's Wedding</title>
+    <meta content="Welcome to Imad & Iman's Wedding" name="description" />
     <meta property="og:image" content="images/pic5.jpeg" />
     <meta property="fb:admins" content="Soonkwon.Justin.Hwang" />
     <link
@@ -35,6 +35,7 @@
     />
     <link href="css/ekko-lightbox.css" rel="stylesheet" />
     <link href="styles/main.css" rel="stylesheet" />
+    <link href="styles/countdown.css" rel="stylesheet" />
     <link
       href="https://fonts.googleapis.com/css?family=Gamja+Flower|Gugi|Noto+Serif+KR|Stylish|Sunflower:300"
       rel="stylesheet"
@@ -67,115 +68,147 @@
     <div class="page-content">
       <div class="div">
         <div class="ww-home-page" id="home">
+          <button
+            class="mobile-envelope"
+            id="mobile-envelope"
+            type="button"
+            aria-label="Open wedding announcement"
+          >
+            <span class="mobile-envelope-stack" aria-hidden="true">
+              <img
+                class="envelope-piece envelope-piece-lower"
+                src="images/envlope/lower_envp.png.webp"
+                alt=""
+              />
+              <img
+                class="envelope-piece envelope-piece-left"
+                src="images/envlope/left_envp.png.webp"
+                alt=""
+              />
+              <img
+                class="envelope-piece envelope-piece-right"
+                src="images/envlope/right_envp.png.webp"
+                alt=""
+              />
+              <img
+                class="envelope-piece envelope-piece-upper"
+                src="images/envlope/upper_envp.png.webp"
+                alt=""
+              />
+              <img
+                class="envelope-piece envelope-piece-temp"
+                src="images/envlope/temp.png.webp"
+                alt=""
+              />
+            </span>
+            <span class="mobile-envelope-text">Click to open</span>
+          </button>
           <div
-            class="
-              ww-wedding-announcement
-              d-flex
-              align-items-center
-              justify-content-start
-            "
+            class="ww-wedding-announcement d-flex align-items-center justify-content-start"
           >
             <div class="container ww-announcement-container">
-              <p class="ww-couple-name ww-title" style="font-size: 4em">
-                Sungwook
-              </p>
-              <p class="ww-couple-name ww-title" style="font-size: 3em">&</p>
-              <p class="ww-couple-name ww-title" style="font-size: 4em">Unji</p>
+              <p class="ww-couple-name ww-title couple-name-large">Imad</p>
+              <p class="ww-couple-name ww-title couple-ampersand">&</p>
+              <p class="ww-couple-name ww-title couple-name-large">Iman</p>
               <br /><br /><br /><br /><br /><br />
               <p
-                class="h2 mt-5 ww-title"
-                style="font-family: 'Gugi', cursive; font-size: 1em"
+                class="h2 mt-5 ww-title announcement-text"
               >
                 | WE ARE GETTING MARRIED |
               </p>
-              <p
-                class="h2 mt-5 ww-title"
-                style="
-                  font-family: 'Noto Serif KR', serif;
-                  font-size: 1em;
-                  letter-spacing: -1px;
-                "
-              >
-                <b style="font-size: 1.4em">2021. 09. 05. SUN 12:00 PM</b>
+              <p class="h2 mt-5 ww-title wedding-date-location">
+                <b class="wedding-date">06/26/2026 at 9:00 PM</b>
                 <br />
-                <br />Wild Pink 248 Broad Ave, Palisades Park, NJ 07650
+                <br />Oran es-senia, Es Senia, Algeria, 31000
               </p>
             </div>
           </div>
         </div>
-        <div class="ww-nav-bar sticky-top bg-light">
-          <nav class="navbar navbar-expand-lg navbar-light">
+        <div
+          class="ww-section parallax-window text-white"
+          data-parallax="scroll"
+          data-image-src="images/gift/gift-background.jpg"
+          id="gifts"
+        >
+          <div class="ww-gift-section">
             <div class="container">
-              <button
-                aria-controls="ww-navbarNav"
-                aria-expanded="false"
-                aria-label="Toggle navigation"
-                class="navbar-toggler"
-                data-target="#ww-navbarNav"
-                data-toggle="collapse"
-                type="button"
-              >
-                <span class="navbar-toggler-icon"></span>
-              </button>
-              <div
-                class="collapse navbar-collapse text-uppercase"
-                id="ww-navbarNav"
-              >
-                <ul class="navbar-nav ml-auto">
-                  <li class="nav-item">
-                    <a class="nav-link smooth-scroll" href="#home">Home</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link smooth-scroll" href="#couple">Couple</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link smooth-scroll" href="#events">Events</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link smooth-scroll" href="#gallery"
-                      >Gallery</a
-                    >
-                  </li>
-                </ul>
+              <div class="col text-center mb-5">
+                <h6 class="serif-heading">
+                  Dear Friends and Family,<br /><br />
+
+                  As we get ready to say "I do," we feel grateful for the
+                  wonderful people in our lives.<br /><br />
+
+                  Your support means the world to us, and we would be honored to
+                  have you with us as we begin our life together.<br />
+
+                  <br /><br />
+                </h6>
+                <h7
+                  class="h7 text-center pb-3 ww-title serif-heading"
+                  >Gift for our wedding</h7
+                >
+                <h5 class="serif-heading">
+                  venmo: @imadiiman
+                </h5>
               </div>
             </div>
-          </nav>
+          </div>
         </div>
-        <div class="ww-section" id="couple">
+
+        <div id="countdown"></div>
+
+        <div class="ww-section ww-schedule-section" id="schedule">
           <div class="container">
-            <h2
-              class="h1 text-center pb-3 ww-title"
-              style="font-family: 'Noto Serif KR', serif"
-            >
-              Groom & Bride
-            </h2>
-            <div class="row text-center">
-              <div class="col-md-6">
-                <div class="mt-3">
-                  <h3
-                    class="h2 ww-title"
-                    style="
-                      font-family: 'Sunflower', sans-serif;
-                      font-size: 1.5em;
-                    "
-                  >
-                    Sungwook Kwon
-                  </h3>
-                  <img alt="Bride" class="img-fluid" src="images/pic9.jpeg" />
+            <div class="text-center mb-5">
+              <h2 class="h1 pb-3 ww-title schedule-title">
+                Schedule of Events
+              </h2>
+              <p class="schedule-subtitle">
+                A simple timeline for the moments we will share together.
+              </p>
+            </div>
+
+            <div class="schedule-stage">
+              <div class="schedule-line" aria-hidden="true"></div>
+              <div class="schedule-rose-wrap" aria-hidden="true">
+                <img
+                  class="schedule-rose"
+                  id="schedule-rose"
+                  src="images/small_rose.webp"
+                  alt=""
+                />
+              </div>
+
+              <div class="schedule-row schedule-row-left">
+                <div class="schedule-time">16:00</div>
+                <div class="schedule-dot" aria-hidden="true"></div>
+                <div class="schedule-event schedule-event-right">
+                  <span>Wedding Ceremony</span>
                 </div>
               </div>
-              <div class="col-md-6">
-                <div class="mt-3">
-                  <h3
-                    class="h2 ww-title"
-                    style="
-                      font-family: 'Sunflower', sans-serif;
-                      font-size: 1.5em;
-                    "
-                  >
-                    Unji Yoo
-                  </h3>
-                  <img alt="Groom" class="img-fluid" src="images/pic8.jpeg" />
+
+              <div class="schedule-row schedule-row-left schedule-row-second">
+                <div class="schedule-time">17:00</div>
+                <div class="schedule-dot" aria-hidden="true"></div>
+                <div class="schedule-event schedule-event-right">
+                  <span>Cocktail Hour</span>
+                </div>
+              </div>
+
+              <div class="schedule-row schedule-row-left schedule-row-third">
+                <div class="schedule-time">19:00</div>
+                <div class="schedule-dot" aria-hidden="true"></div>
+                <div class="schedule-event schedule-event-right">
+                  <span>Dinner</span>
+                </div>
+              </div>
+
+              <div class="schedule-row schedule-row-left schedule-row-fourth">
+                <div class="schedule-time">20:00</div>
+                <div class="schedule-dot" aria-hidden="true"></div>
+                <div class="schedule-event schedule-event-right">
+                  <span>Party</span>
                 </div>
               </div>
             </div>
@@ -184,40 +217,38 @@
         <div class="ww-section bg-light" id="events">
           <div class="container ww-wedding-event">
             <h2
-              class="h1 text-center pb-3 ww-title"
-              style="font-family: 'Noto Serif KR', serif"
+              class="h1 text-center pb-3 ww-title serif-heading"
             >
-              We invite you!
+              Location
             </h2>
             <div class="row">
               <div class="col-md-7 col-sm-12">
                 <div class="my-3">
-                  <div class="h4">Wild Pink</div>
+                  <div class="h4">Wedding Celebration</div>
                   <ul>
                     <li>
                       <i class="text-muted fas fa-map-marker-alt"></i>
                       <span class="pl-2 text-muted"
-                        >248 Broad Ave, Palisades Park, NJ 07650</span
+                        >Oran es-senia, Es Senia, Algeria, 31000</span
                       >
                     </li>
 
                     <li class="pt-2">
                       <i class="text-muted far fa-calendar-alt"></i>
-                      <span class="pl-2 text-muted"
-                        >2021. 09. 05. SUN 12:00 PM</span
-                      >
+                      <span class="pl-2 text-muted">06/26/2026 at 9:00 PM</span>
                     </li>
-                    <br />
-                    <a
-                      href="https://www.google.com/maps/place/wild+pink/@40.8471026,-74.0003605,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2f72ec67aa247:0x6d7af0abd2ca2794!8m2!3d40.8470986!4d-73.9981718"
-                    >
-                      <img
-                        alt="google-map"
-                        class="map-icon"
-                        id="google-map"
-                        src="images/map/google-map.png"
-                      />
-                    </a>
+                    <li class="pt-2">
+                      <a
+                        href="https://www.google.com/maps/place/Oran,+Algeria/"
+                      >
+                        <img
+                          alt="google-map"
+                          class="map-icon"
+                          id="google-map"
+                          src="images/map/google-map.png"
+                        />
+                      </a>
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -237,11 +268,15 @@
           <div class="ww-photo-gallery">
             <div class="container">
               <h2
-                class="h1 text-center pb-3 ww-title"
-                style="font-family: 'Noto Serif KR', serif"
+              class="h1 text-center pb-3 ww-title serif-heading"
               >
                 Photo gallery
               </h2>
+              <img
+                class="gallery-scroll-hint"
+                src="images/scrool.webp"
+                alt="Scroll photos"
+              />
               <div class="ww-gallery">
                 <div class="card-columns">
                   <div
@@ -301,7 +336,7 @@
                       />
                     </a>
                   </div>
-                  
+
                   <div class="card" data-groups='["party","wedding"]'>
                     <a data-gallery="ww-gallery" data-toggle="lightbox">
                       <img
@@ -343,39 +378,6 @@
             </div>
           </div>
         </div>
-        <div
-          class="ww-section parallax-window text-white"
-          data-parallax="scroll"
-          data-image-src="images/gift/gift-background.jpg"
-          id="gifts"
-        >
-          <div class="ww-gift-section">
-            <div class="container">
-              <div class="col text-center mb-5">
-                <h6 style="font-family: 'Noto Serif KR', serif">
-                  함께 있을 때 가장 나 다운 모습이 되고 함께 있을 때 미래를
-                  꿈꾸게 하는 사람을 만났습니다.<br /><br />
-
-                  기대되는 여름 휴가처럼 그 사람과 인생이라는 여행을 함께
-                  시작하려 합니다.<br /><br />
-
-                  저희 여행의 시작점에 귀한 분들을 초대하오니 오셔서
-                  축복해주시면 큰 기쁨이 될 것 같습니다.<br />
-
-                  <br /><br />
-                </h6>
-                <h7
-                  class="h7 text-center pb-3 ww-title"
-                  style="font-family: 'Noto Serif KR', serif"
-                  >Gift for our wedding</h7
-                >
-                <h5 style="font-family: 'Noto Serif KR', serif">
-                  venmo: @unjiyoo
-                </h5>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
     <footer></footer>
@@ -385,13 +387,17 @@
     <script src="js/aos.js"></script>
     <script src="js/parallax.min.js"></script>
     <script src="js/ekko-lightbox.min.js"></script>
+    <script src="js/main.js"></script>
 
     <div class="bottom_left">
-      <audio id="player" src="mus.mp3"></audio>
+      <audio id="player" src="mus.mp3" loop autoplay></audio>
       <div>
         <i
+          id="music-play-button"
           class="fa fa-music fa-2x"
-          onclick="document.getElementById('player').play()"
+          aria-label="Toggle music"
+          role="button"
+          tabindex="0"
         ></i>
       </div>
     </div>
